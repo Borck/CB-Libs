@@ -8,7 +8,7 @@
     <PackageVersion Include="Microsoft.Testing.Extensions.TrxReport" Version="2.5.3" />
     <PackageVersion Include="Microsoft.Win32.Registry" Version="5.0.0" />
     <PackageVersion Include="PolySharp" Version="1.17.1" />
-    <PackageVersion Include="protobuf-net" Version="3.4.40" />
+    <PackageVersion Include="protobuf-net" Version="3.4.51" />
     <PackageVersion Include="SharpPcap" Version="6.3.1" />
     <PackageVersion Include="System.Drawing.Common" Version="11.0.0" />
     <PackageVersion Include="System.Reactive" Version="7.0.0" />
