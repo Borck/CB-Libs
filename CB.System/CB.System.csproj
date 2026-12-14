@@ -14,6 +14,7 @@
 
   <!-- net48 and netstandard2.0 lack what the newer targets have in the box. -->
   <ItemGroup Condition="'$(TargetFramework)' == 'net48' Or '$(TargetFramework)' == 'netstandard2.0'">
+    <PackageReference Include="Microsoft.Bcl.AsyncInterfaces" />
     <PackageReference Include="PolySharp" PrivateAssets="all" />
     <PackageReference Include="System.Text.Json" />
   </ItemGroup>
